@@ -1,0 +1,2 @@
+Hey ! Thank you for visiting this page ! We're glad you pay attention to Future Awaits.
+Future Awaits is a student graduation project, it's an adventure game about a divinity alone in a world where the time is frozen. You'll have to find a way to launch again the flow of the time and find who you are and what's your role in this frozen world 
